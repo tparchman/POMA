@@ -1,0 +1,286 @@
+sample_name	library_ID	title	library_strategy	library_source	library_selection	library_layout	platform	instrument_model	design_description	filetype	filename	filename2	filename3	filename4	assembly	fasta_file
+PM_HP_4	PM_HP_4	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_HP_4.fastq.gz					
+PM_HP_5	PM_HP_5	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_HP_5.fastq.gz					
+PM_HP_6	PM_HP_6	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_HP_6.fastq.gz					
+PM_HP_7	PM_HP_7	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_HP_7.fastq.gz					
+PM_HP_8	PM_HP_8	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_HP_8.fastq.gz					
+PM_HP_9	PM_HP_9	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_HP_9.fastq.gz					
+PM_HP_10	PM_HP_10	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_HP_10.fastq.gz					
+PM_HP_11	PM_HP_11	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_HP_11.fastq.gz					
+PM_HP_12	PM_HP_12	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_HP_12.fastq.gz					
+PM_HP_13	PM_HP_13	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_HP_13.fastq.gz					
+PM_HP_14	PM_HP_14	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_HP_14.fastq.gz					
+PM_HP_15	PM_HP_15	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_HP_15.fastq.gz					
+PM_JA_1	PM_JA_1	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_JA_1.fastq.gz					
+PM_JA_2	PM_JA_2	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_JA_2.fastq.gz					
+PM_JA_3	PM_JA_3	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_JA_3.fastq.gz					
+PM_JA_4	PM_JA_4	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_JA_4.fastq.gz					
+PM_JA_5	PM_JA_5	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_JA_5.fastq.gz					
+PM_JA_6	PM_JA_6	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_JA_6.fastq.gz					
+PM_JA_7	PM_JA_7	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_JA_7.fastq.gz					
+PM_JA_8	PM_JA_8	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_JA_8.fastq.gz					
+PM_JA_9	PM_JA_9	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_JA_9.fastq.gz					
+PM_JA_10	PM_JA_10	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_JA_10.fastq.gz					
+PM_JA_11	PM_JA_11	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_JA_11.fastq.gz					
+PM_JA_12	PM_JA_12	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_JA_12.fastq.gz					
+PM_JA_14	PM_JA_14	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_JA_14.fastq.gz					
+PM_JA_15	PM_JA_15	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_JA_15.fastq.gz					
+PM_LB_1	PM_LB_1	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_LB_1.fastq.gz					
+PM_LB_2	PM_LB_2	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_LB_2.fastq.gz					
+PM_LB_3	PM_LB_3	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_LB_3.fastq.gz					
+PM_LB_4	PM_LB_4	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_LB_4.fastq.gz					
+PM_LB_5	PM_LB_5	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_LB_5.fastq.gz					
+PM_LB_6	PM_LB_6	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_LB_6.fastq.gz					
+PM_LB_7	PM_LB_7	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_LB_7.fastq.gz					
+PM_LB_8	PM_LB_8	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_LB_8.fastq.gz					
+PM_LB_9	PM_LB_9	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_LB_9.fastq.gz					
+PM_LB_10	PM_LB_10	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_LB_10.fastq.gz					
+PM_LB_11	PM_LB_11	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_LB_11.fastq.gz					
+PM_LB_12	PM_LB_12	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_LB_12.fastq.gz					
+PM_LB_13	PM_LB_13	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_LB_13.fastq.gz					
+PM_LB_14	PM_LB_14	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_LB_14.fastq.gz					
+PM_LB_15	PM_LB_15	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_LB_15.fastq.gz					
+PM_LB_16	PM_LB_16	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_LB_16.fastq.gz					
+PM_LB_17	PM_LB_17	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_LB_17.fastq.gz					
+PM_ME_4	PM_ME_4	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_ME_4.fastq.gz					
+PM_ME_5	PM_ME_5	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_ME_5.fastq.gz					
+PM_ME_6	PM_ME_6	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_ME_6.fastq.gz					
+PM_ME_7	PM_ME_7	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_ME_7.fastq.gz					
+PM_ME_8	PM_ME_8	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_ME_8.fastq.gz					
+PM_ME_10	PM_ME_10	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_ME_10.fastq.gz					
+PM_ME_14	PM_ME_14	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_ME_14.fastq.gz					
+PM_ME_15	PM_ME_15	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_ME_15.fastq.gz					
+PM_MT_1	PM_MT_1	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_MT_1.fastq.gz					
+PM_MT_2	PM_MT_2	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_MT_2.fastq.gz					
+PM_MT_3	PM_MT_3	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_MT_3.fastq.gz					
+PM_MT_4	PM_MT_4	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_MT_4.fastq.gz					
+PM_MT_5	PM_MT_5	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_MT_5.fastq.gz					
+PM_MT_6	PM_MT_6	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_MT_6.fastq.gz					
+PM_MT_7	PM_MT_7	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_MT_7.fastq.gz					
+PM_MT_8	PM_MT_8	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_MT_8.fastq.gz					
+PM_MT_9	PM_MT_9	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_MT_9.fastq.gz					
+PM_MT_10	PM_MT_10	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_MT_10.fastq.gz					
+PM_MT_11	PM_MT_11	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_MT_11.fastq.gz					
+PM_MT_12	PM_MT_12	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_MT_12.fastq.gz					
+PM_MT_13	PM_MT_13	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_MT_13.fastq.gz					
+PM_MT_14	PM_MT_14	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_MT_14.fastq.gz					
+PM_MT_15	PM_MT_15	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_MT_15.fastq.gz					
+PM_PP_1	PM_PP_1	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_PP_1.fastq.gz					
+PM_PP_2	PM_PP_2	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_PP_2.fastq.gz					
+PM_PP_3	PM_PP_3	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_PP_3.fastq.gz					
+PM_PP_4	PM_PP_4	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_PP_4.fastq.gz					
+PM_PP_5	PM_PP_5	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_PP_5.fastq.gz					
+PM_PP_6	PM_PP_6	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_PP_6.fastq.gz					
+PM_PP_7	PM_PP_7	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_PP_7.fastq.gz					
+PM_PP_8	PM_PP_8	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_PP_8.fastq.gz					
+PM_PP_9	PM_PP_9	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_PP_9.fastq.gz					
+PM_PP_10	PM_PP_10	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_PP_10.fastq.gz					
+PM_WV_1	PM_WV_1	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_WV_1.fastq.gz					
+PM_WV_2	PM_WV_2	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_WV_2.fastq.gz					
+PM_WV_3	PM_WV_3	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_WV_3.fastq.gz					
+PM_WV_4	PM_WV_4	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_WV_4.fastq.gz					
+PM_WV_5	PM_WV_5	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_WV_5.fastq.gz					
+PM_WV_6	PM_WV_6	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_WV_6.fastq.gz					
+PM_WV_7	PM_WV_7	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_WV_7.fastq.gz					
+PM_WV_8	PM_WV_8	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_WV_8.fastq.gz					
+PM_WV_9	PM_WV_9	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_WV_9.fastq.gz					
+PM_WV_11	PM_WV_11	ddRADseq of Polites mardon: leg	RAD-Seq	GENOMIC	Restriction Digest	single	ILLUMINA	Illumina NovaSeq 6000	"ddRADseq library preparation following Parchman et al. 2012, using EcoRI and MseI restriction digestion and uniquely barcoded Illumina adapters ligated to fragments from each individual with T4 DNA ligase, PCR amplified with Iproof polymerase, size-selected to 350-450 bp (PippinPrep) prior to SR 100 sequencing on single NovaSeq 6000 lane with S2 chemistry"	fastq	PM_WV_11.fastq.gz					
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
+																
